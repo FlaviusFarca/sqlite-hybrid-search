@@ -1,0 +1,89 @@
+{
+  "split": "train",
+  "train_query_count": 809,
+  "test_overlap_count": 0,
+  "dense_backend": "onnx_int8",
+  "elapsed_s": 21.6,
+  "best": {
+    "title_weight": 1.0,
+    "w_lexical": 0.3,
+    "w_dense": 0.7,
+    "recall_10": 0.8711,
+    "mrr_10": 0.7301,
+    "ndcg_10": 0.7586
+  },
+  "grid": [
+    {
+      "title_weight": 1.0,
+      "w_lexical": 0.5,
+      "w_dense": 0.5,
+      "recall_10": 0.8652,
+      "mrr_10": 0.7274,
+      "ndcg_10": 0.756
+    },
+    {
+      "title_weight": 1.0,
+      "w_lexical": 0.4,
+      "w_dense": 0.6,
+      "recall_10": 0.8695,
+      "mrr_10": 0.7251,
+      "ndcg_10": 0.7551
+    },
+    {
+      "title_weight": 1.0,
+      "w_lexical": 0.3,
+      "w_dense": 0.7,
+      "recall_10": 0.8711,
+      "mrr_10": 0.7301,
+      "ndcg_10": 0.7586
+    },
+    {
+      "title_weight": 2.0,
+      "w_lexical": 0.5,
+      "w_dense": 0.5,
+      "recall_10": 0.8683,
+      "mrr_10": 0.7281,
+      "ndcg_10": 0.7568
+    },
+    {
+      "title_weight": 2.0,
+      "w_lexical": 0.4,
+      "w_dense": 0.6,
+      "recall_10": 0.8677,
+      "mrr_10": 0.7242,
+      "ndcg_10": 0.7539
+    },
+    {
+      "title_weight": 2.0,
+      "w_lexical": 0.3,
+      "w_dense": 0.7,
+      "recall_10": 0.8741,
+      "mrr_10": 0.7262,
+      "ndcg_10": 0.7565
+    },
+    {
+      "title_weight": 3.0,
+      "w_lexical": 0.5,
+      "w_dense": 0.5,
+      "recall_10": 0.8646,
+      "mrr_10": 0.7278,
+      "ndcg_10": 0.7561
+    },
+    {
+      "title_weight": 3.0,
+      "w_lexical": 0.4,
+      "w_dense": 0.6,
+      "recall_10": 0.8664,
+      "mrr_10": 0.7222,
+      "ndcg_10": 0.7522
+    },
+    {
+      "title_weight": 3.0,
+      "w_lexical": 0.3,
+      "w_dense": 0.7,
+      "recall_10": 0.8735,
+      "mrr_10": 0.7272,
+      "ndcg_10": 0.7568
+    }
+  ]
+}

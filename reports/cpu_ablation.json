@@ -1,0 +1,34 @@
+[
+  {
+    "max_length": 512,
+    "num_threads": null,
+    "dense_p50_ms": 10.08,
+    "rerank10_p50_ms": 660.32,
+    "rerank10_p95_ms": 881.13,
+    "ndcg_10": 0.7913
+  },
+  {
+    "max_length": 512,
+    "num_threads": 6,
+    "dense_p50_ms": 10.78,
+    "rerank10_p50_ms": 564.8,
+    "rerank10_p95_ms": 798.27,
+    "ndcg_10": 0.7913
+  },
+  {
+    "max_length": 256,
+    "num_threads": null,
+    "dense_p50_ms": 6.63,
+    "rerank10_p50_ms": 187.1,
+    "rerank10_p95_ms": 198.32,
+    "ndcg_10": 0.7828
+  },
+  {
+    "max_length": 256,
+    "num_threads": 6,
+    "dense_p50_ms": 6.48,
+    "rerank10_p50_ms": 183.91,
+    "rerank10_p95_ms": 191.15,
+    "ndcg_10": 0.7828
+  }
+]
